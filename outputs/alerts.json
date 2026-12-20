@@ -1,0 +1,746 @@
+{
+  "today": "2026-12-07",
+  "notices": [
+    {
+      "title": "Ahmedabad Traffic Diversions for Two Months Due to Bullet Train Project Work",
+      "source_url": "https://theliveahmedabad.com/2026/12/02/ahmedabad-traffic-diversions-for-two-months-due-to-bullet-train-project-work/",
+      "source_short": "The Live Ahmedabad 2Dec",
+      "kind": "road_closure",
+      "window": {
+        "start": "2026-12-01",
+        "end": "2027-01-31",
+        "start_dt": null,
+        "end_dt": null,
+        "daily_hours": "00:00-05:00",
+        "diversion_until": null
+      },
+      "sub_windows": [
+        {
+          "type": "road",
+          "places": [
+            "Jashodanagar",
+            "Ghodasar",
+            "BRTS corridor (Jashodanagar-Ghodasar)",
+            "Maninagar",
+            "Dakshini",
+            "Nathalal Zagda Bridge"
+          ],
+          "start": "2026-12-01",
+          "end": "2027-01-31",
+          "end_capped": false,
+          "start_dt": null,
+          "end_dt": null,
+          "daily_hours": "00:00-05:00"
+        }
+      ],
+      "affected_places": [
+        "Jashodanagar",
+        "Ghodasar",
+        "BRTS corridor (Jashodanagar-Ghodasar)",
+        "Maninagar",
+        "Dakshini",
+        "Nathalal Zagda Bridge"
+      ],
+      "alternative_places": [
+        "BRTS corridor (Maninagar)",
+        "L.G. Corner",
+        "Siddhi Vinayak Circle",
+        "Hedki Garden",
+        "Anupam Bridge"
+      ],
+      "alternative_routes": [
+        {
+          "places": [
+            "BRTS corridor (Maninagar)"
+          ],
+          "display": "BRTS corridor (Maninagar)",
+          "sentence": "Maninagar Railway Station to Railway Crossing: The BRTS corridor can be used as an alternative route."
+        },
+        {
+          "places": [
+            "Khokhra",
+            "L.G. Corner",
+            "Siddhi Vinayak Circle",
+            "Hedki Garden",
+            "Anupam Bridge"
+          ],
+          "display": "Khokhra via L.G. Corner → Siddhi Vinayak Circle → Hedki Garden → Anupam Bridge",
+          "sentence": "Towards Khokhra: Commuters can travel via LG Corner, Siddhi Vinayak Circle, Hedki Garden and Anupam Bridge."
+        }
+      ],
+      "alternative_sentences": [
+        "Maninagar Railway Station to Railway Crossing: The BRTS corridor can be used as an alternative route.",
+        "Towards Khokhra: Commuters can travel via LG Corner, Siddhi Vinayak Circle, Hedki Garden and Anupam Bridge."
+      ],
+      "extra_stoppages": [],
+      "road_alternative_missing": false,
+      "confidence": "high",
+      "end_capped": false,
+      "operator_review": false,
+      "operator_review_reasons": [],
+      "provenance": {
+        "affected": {
+          "Jashodanagar": "Jashodanagar to Ghodasar: The BRTS corridor connecting Jashodanagar Char Rasta to Ghodasar Char Rasta will remain closed.",
+          "Ghodasar": "Jashodanagar to Ghodasar: The BRTS corridor connecting Jashodanagar Char Rasta to Ghodasar Char Rasta will remain closed.",
+          "BRTS corridor (Jashodanagar-Ghodasar)": "Jashodanagar to Ghodasar: The BRTS corridor connecting Jashodanagar Char Rasta to Ghodasar Char Rasta will remain closed.",
+          "Maninagar": "Maninagar to Dakshini: The road on one side towards Dakshini from Maninagar Railway Crossing, the stretch between Maninagar Railway Station and the railway crossing, and roads on both sides of Nathalal Zagda Bridge will remain closed.",
+          "Dakshini": "Maninagar to Dakshini: The road on one side towards Dakshini from Maninagar Railway Crossing, the stretch between Maninagar Railway Station and the railway crossing, and roads on both sides of Nathalal Zagda Bridge will remain closed.",
+          "Nathalal Zagda Bridge": "Maninagar to Dakshini: The road on one side towards Dakshini from Maninagar Railway Crossing, the stretch between Maninagar Railway Station and the railway crossing, and roads on both sides of Nathalal Zagda Bridge will remain closed."
+        },
+        "alternatives": [
+          "Maninagar Railway Station to Railway Crossing: The BRTS corridor can be used as an alternative route.",
+          "Towards Khokhra: Commuters can travel via LG Corner, Siddhi Vinayak Circle, Hedki Garden and Anupam Bridge."
+        ],
+        "window_end": "end date as stated in the notice"
+      },
+      "hazards": [
+        {
+          "sub_type": "road",
+          "places": [
+            "Jashodanagar",
+            "Ghodasar",
+            "BRTS corridor (Jashodanagar-Ghodasar)",
+            "Maninagar",
+            "Dakshini",
+            "Nathalal Zagda Bridge"
+          ],
+          "hazard_types": [
+            "night_work_zone",
+            "diversion"
+          ],
+          "severity": "high",
+          "road_users": [
+            "two_wheeler",
+            "pedestrian"
+          ],
+          "guidance": {
+            "night_work_zone": {
+              "two_wheeler": {
+                "en": "Two-wheelers: slow down, keep headlights on dip, use the stated alternative after dark.",
+                "gu": "ટુ-વ્હીલર: ધીમે ચલાવો, હેડલાઇટ ચાલુ રાખો, અંધારામાં વૈકલ્પિક રૂટ વાપરો.",
+                "hi": "दोपहिया: धीमे चलें, हेडलाइट जलाए रखें, अंधेरे में वैकल्पिक रूट लें।"
+              },
+              "pedestrian": {
+                "en": "Do not walk through the work zone after dark; use the lit alternative route.",
+                "gu": "અંધારામાં જ્યાં કામ ચાલે છે ત્યાં ચાલીને ન જાઓ; પ્રકાશવાળો વૈકલ્પિક રૂટ વાપરો.",
+                "hi": "अंधेरे में कार्य क्षेत्र से पैदल न जाएं; रोशनी वाला वैकल्पिक रूट लें।"
+              }
+            },
+            "diversion": {
+              "two_wheeler": {
+                "en": "Follow the signed diversion and allow extra time.",
+                "gu": "સાઇનવાળા ડાયવર્ઝનને અનુસરો અને વધારાનો સમય રાખો.",
+                "hi": "बोर्ड वाले डायवर्ज़न का पालन करें और अतिरिक्त समय रखें।"
+              },
+              "pedestrian": {
+                "en": "Follow the signed diversion and allow extra time.",
+                "gu": "સાઇનવાળા ડાયવર્ઝનને અનુસરો અને વધારાનો સમય રાખો.",
+                "hi": "बोर्ड वाले डायवर्ज़न का पालन करें और अतिरिक्त समय रखें।"
+              }
+            }
+          },
+          "reasons": [
+            "night daily hours 00:00-05:00 + work cue",
+            "stated alternative route"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Makarba underpass closure notice (Gujarati original, GSTV)",
+      "source_url": "https://www.gstv.in/news/gujarat/ahmedabad/the-makarba-underpass-in-ahmedabad-will-be-closed-for-2-months-an-alternative-route-for-motorists-will-be-announced-from-december-5",
+      "source_short": "GSTV 4Dec",
+      "kind": "road_closure",
+      "window": {
+        "start": "2026-12-05",
+        "end": "2027-02-04",
+        "start_dt": "2026-12-05T00:00:00",
+        "end_dt": "2027-02-04T00:00:00",
+        "daily_hours": null,
+        "diversion_until": null
+      },
+      "sub_windows": [
+        {
+          "type": "road",
+          "places": [
+            "Makarba",
+            "Makarba underpass",
+            "Batak Circle",
+            "Sarkhej",
+            "SG Highway"
+          ],
+          "start": "2026-12-05",
+          "end": "2027-02-04",
+          "end_capped": false,
+          "start_dt": "2026-12-05T00:00:00",
+          "end_dt": "2027-02-04T00:00:00",
+          "daily_hours": null
+        }
+      ],
+      "affected_places": [
+        "Makarba",
+        "Makarba underpass",
+        "Batak Circle",
+        "Sarkhej",
+        "SG Highway"
+      ],
+      "alternative_places": [
+        "Makarba overbridge",
+        "LC-24",
+        "LC-26 (Katariya underpass)"
+      ],
+      "alternative_routes": [
+        {
+          "places": [
+            "Makarba overbridge"
+          ],
+          "display": "Makarba overbridge",
+          "sentence": "- બતક સર્કલથી મકરબા તરફ જવા માટે નવા બનેલા મકરબા ઓવરબ્રિજનો ઉપયોગ કરી શકાશે."
+        },
+        {
+          "places": [
+            "LC-24"
+          ],
+          "display": "LC-24",
+          "sentence": "- બતક સર્કલથી નવા બ્રિજની નીચેથી મકરબા ટોરેન્ટ પાવર પાસે આવેલા રેલવે ફાટક નંબર LC-24 મારફતે એસજી હાઇવે તરફ અવરજવર કરી શકાશે."
+        },
+        {
+          "places": [
+            "LC-26 (Katariya underpass)"
+          ],
+          "display": "LC-26 (Katariya underpass)",
+          "sentence": "- સરખેજ અને મકરબા તરફથી એસજી હાઇવે તરફ જવા માટે મકરબા કટરિયા અંડરપાસ (LC-26)નો ઉપયોગ કરવાનો રહેશે."
+        }
+      ],
+      "alternative_sentences": [
+        "- બતક સર્કલથી મકરબા તરફ જવા માટે નવા બનેલા મકરબા ઓવરબ્રિજનો ઉપયોગ કરી શકાશે.",
+        "- બતક સર્કલથી નવા બ્રિજની નીચેથી મકરબા ટોરેન્ટ પાવર પાસે આવેલા રેલવે ફાટક નંબર LC-24 મારફતે એસજી હાઇવે તરફ અવરજવર કરી શકાશે.",
+        "- સરખેજ અને મકરબા તરફથી એસજી હાઇવે તરફ જવા માટે મકરબા કટરિયા અંડરપાસ (LC-26)નો ઉપયોગ કરવાનો રહેશે."
+      ],
+      "extra_stoppages": [],
+      "road_alternative_missing": false,
+      "confidence": "high",
+      "end_capped": false,
+      "operator_review": false,
+      "operator_review_reasons": [],
+      "provenance": {
+        "affected": {
+          "Makarba": "5 ડિસેમ્બરથી 4 ફેબ્રુઆરી સુધી અંડરપાસ બંધ\n\nપશ્ચિમ રેલવે દ્વારા હાથ ધરાનારી ડબલિંગની કામગીરીને ધ્યાનમાં રાખીને અંડરપાસ નંબર 21(A), એટલે કે બતક સર્કલ મકરબા અંડરપાસ, તમામ પ્રકારનાં વાહનો માટે બંધ રહેશે.",
+          "Makarba underpass": "5 ડિસેમ્બરથી 4 ફેબ્રુઆરી સુધી અંડરપાસ બંધ\n\nપશ્ચિમ રેલવે દ્વારા હાથ ધરાનારી ડબલિંગની કામગીરીને ધ્યાનમાં રાખીને અંડરપાસ નંબર 21(A), એટલે કે બતક સર્કલ મકરબા અંડરપાસ, તમામ પ્રકારનાં વાહનો માટે બંધ રહેશે.",
+          "Batak Circle": "5 ડિસેમ્બરથી 4 ફેબ્રુઆરી સુધી અંડરપાસ બંધ\n\nપશ્ચિમ રેલવે દ્વારા હાથ ધરાનારી ડબલિંગની કામગીરીને ધ્યાનમાં રાખીને અંડરપાસ નંબર 21(A), એટલે કે બતક સર્કલ મકરબા અંડરપાસ, તમામ પ્રકારનાં વાહનો માટે બંધ રહેશે.",
+          "Sarkhej": "આ સમયગાળા દરમિયાન સરખેજ અને મકરબા તરફથી એસજી હાઇવે તરફ જવા માટે આ અંડરપાસનો ઉપયોગ કરી શકાશે નહીં.",
+          "SG Highway": "આ સમયગાળા દરમિયાન સરખેજ અને મકરબા તરફથી એસજી હાઇવે તરફ જવા માટે આ અંડરપાસનો ઉપયોગ કરી શકાશે નહીં."
+        },
+        "alternatives": [
+          "- બતક સર્કલથી મકરબા તરફ જવા માટે નવા બનેલા મકરબા ઓવરબ્રિજનો ઉપયોગ કરી શકાશે.",
+          "- બતક સર્કલથી નવા બ્રિજની નીચેથી મકરબા ટોરેન્ટ પાવર પાસે આવેલા રેલવે ફાટક નંબર LC-24 મારફતે એસજી હાઇવે તરફ અવરજવર કરી શકાશે.",
+          "- સરખેજ અને મકરબા તરફથી એસજી હાઇવે તરફ જવા માટે મકરબા કટરિયા અંડરપાસ (LC-26)નો ઉપયોગ કરવાનો રહેશે."
+        ],
+        "window_end": "end date as stated in the notice"
+      },
+      "hazards": [
+        {
+          "sub_type": "road",
+          "places": [
+            "Makarba",
+            "Makarba underpass",
+            "Batak Circle",
+            "Sarkhej",
+            "SG Highway"
+          ],
+          "hazard_types": [
+            "underpass_closure",
+            "diversion"
+          ],
+          "severity": "medium",
+          "road_users": [
+            "two_wheeler",
+            "pedestrian"
+          ],
+          "guidance": {
+            "underpass_closure": {
+              "two_wheeler": {
+                "en": "Use the stated alternative route; do not enter the closed underpass.",
+                "gu": "આપેલો વૈકલ્પિક રૂટ વાપરો; બંધ અંડરપાસમાં ન જાઓ.",
+                "hi": "बताया गया वैकल्पिक रूट लें; बंद अंडरपास में न जाएं।"
+              },
+              "pedestrian": {
+                "en": "Do not walk through the closed underpass; cross at the marked crossing on the alternative route.",
+                "gu": "બંધ અંડરપાસમાંથી ચાલીને ન જાઓ; વૈકલ્પિક રૂટ પરના ચિહ્નિત ક્રોસિંગથી પસાર થાઓ.",
+                "hi": "बंद अंडरपास से पैदल न जाएं; वैकल्पिक रूट पर निर्धारित क्रॉसिंग से पार करें।"
+              }
+            },
+            "diversion": {
+              "two_wheeler": {
+                "en": "Follow the signed diversion and allow extra time.",
+                "gu": "સાઇનવાળા ડાયવર્ઝનને અનુસરો અને વધારાનો સમય રાખો.",
+                "hi": "बोर्ड वाले डायवर्ज़न का पालन करें और अतिरिक्त समय रखें।"
+              },
+              "pedestrian": {
+                "en": "Follow the signed diversion and allow extra time.",
+                "gu": "સાઇનવાળા ડાયવર્ઝનને અનુસરો અને વધારાનો સમય રાખો.",
+                "hi": "बोर्ड वाले डायवर्ज़न का पालन करें और अतिरिक्त समय रखें।"
+              }
+            }
+          },
+          "reasons": [
+            "underpass among affected places",
+            "stated alternative route"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ahmedabad Train Diversions Announced for Railway Works",
+      "source_url": "https://urbanacres.in/ahmedabad-train-diversions-a-uae1ed4ccd554beed3/",
+      "source_short": "Urban Acres 3Dec",
+      "kind": "mixed",
+      "window": {
+        "start": "2026-12-05",
+        "end": "2026-12-07",
+        "start_dt": "2026-12-05T08:00:00",
+        "end_dt": "2026-12-07T20:00:00",
+        "daily_hours": null,
+        "diversion_until": "2026-12-21"
+      },
+      "sub_windows": [
+        {
+          "type": "road",
+          "places": [
+            "Adaraj Moti",
+            "Gandhinagar"
+          ],
+          "start": "2026-12-05",
+          "end": "2026-12-07",
+          "end_capped": false,
+          "start_dt": "2026-12-05T08:00:00",
+          "end_dt": "2026-12-07T20:00:00",
+          "daily_hours": null
+        },
+        {
+          "type": "rail",
+          "places": [
+            "Satlana",
+            "Dudia",
+            "Dundada",
+            "Luni",
+            "Samdari",
+            "Bhildi",
+            "Ahmedabad",
+            "Mehsana",
+            "Palanpur",
+            "Abu Road",
+            "Phalna",
+            "Marwar",
+            "Pali Marwar"
+          ],
+          "start": "2026-12-05",
+          "end": "2026-12-21",
+          "end_capped": false,
+          "start_dt": null,
+          "end_dt": null,
+          "daily_hours": null
+        }
+      ],
+      "affected_places": [
+        "Adaraj Moti",
+        "Gandhinagar",
+        "Ahmedabad",
+        "Mehsana",
+        "Palanpur"
+      ],
+      "alternative_places": [],
+      "alternative_routes": [],
+      "alternative_sentences": [
+        "The diverted services will receive additional stoppages at Mehsana, Palanpur, Abu Road, Phalna, Marwar and Pali Marwar, the report said."
+      ],
+      "extra_stoppages": [
+        "Mehsana",
+        "Palanpur",
+        "Abu Road",
+        "Phalna",
+        "Marwar",
+        "Pali Marwar"
+      ],
+      "road_alternative_missing": true,
+      "confidence": "medium",
+      "end_capped": false,
+      "operator_review": false,
+      "operator_review_reasons": [],
+      "provenance": {
+        "affected": {
+          "Adaraj Moti": "Railway crossing number 7 on the Adaraj Moti-Gandhinagar route will remain closed to road traffic from 8am on December 5 until 8pm on December 7, according to a Western Railway update cited by Divya Bhaskar.",
+          "Gandhinagar": "Railway crossing number 7 on the Adaraj Moti-Gandhinagar route will remain closed to road traffic from 8am on December 5 until 8pm on December 7, according to a Western Railway update cited by Divya Bhaskar.",
+          "Ahmedabad": "As a result, around 11 trains travelling through Ahmedabad, Mehsana and Palanpur will operate on diverted routes until December 21.",
+          "Mehsana": "As a result, around 11 trains travelling through Ahmedabad, Mehsana and Palanpur will operate on diverted routes until December 21.",
+          "Palanpur": "As a result, around 11 trains travelling through Ahmedabad, Mehsana and Palanpur will operate on diverted routes until December 21."
+        },
+        "alternatives": [
+          "The diverted services will receive additional stoppages at Mehsana, Palanpur, Abu Road, Phalna, Marwar and Pali Marwar, the report said."
+        ],
+        "window_end": "end date as stated in the notice"
+      },
+      "hazards": [
+        {
+          "sub_type": "road",
+          "places": [
+            "Adaraj Moti",
+            "Gandhinagar"
+          ],
+          "hazard_types": [
+            "level_crossing_closure"
+          ],
+          "severity": "high",
+          "road_users": [
+            "two_wheeler",
+            "pedestrian"
+          ],
+          "guidance": {
+            "level_crossing_closure": {
+              "two_wheeler": {
+                "en": "Do not cross closed gates; use the stated alternative crossing.",
+                "gu": "બંધ ફાટક ઓળંગશો નહીં; આપેલો વૈકલ્પિક ક્રોસિંગ વાપરો.",
+                "hi": "बंद फाटक पार न करें; बताया गया वैकल्पिक क्रॉसिंग लें।"
+              },
+              "pedestrian": {
+                "en": "Do not cross closed gates on foot; use the stated alternative crossing.",
+                "gu": "બંધ ફાટક પગપાળા ઓળંગશો નહીં; આપેલો વૈકલ્પિક ક્રોસિંગ વાપરો.",
+                "hi": "बंद फाटक पैदल पार न करें; बताया गया वैकल्पिक क्रॉसिंग लें।"
+              }
+            }
+          },
+          "reasons": [
+            "railway-crossing closure cue in the same sentence",
+            "no alternative route stated for the road hazard"
+          ]
+        },
+        {
+          "sub_type": "rail",
+          "places": [
+            "Satlana",
+            "Dudia",
+            "Dundada",
+            "Luni",
+            "Samdari",
+            "Bhildi",
+            "Ahmedabad",
+            "Mehsana",
+            "Palanpur",
+            "Abu Road",
+            "Phalna",
+            "Marwar",
+            "Pali Marwar"
+          ],
+          "hazard_types": [
+            "rail_diversion"
+          ],
+          "severity": "medium",
+          "road_users": [
+            "rail passenger"
+          ],
+          "guidance": {},
+          "reasons": [
+            "rail diversion: affects rail passengers, out of scope for this Theme-2 rider/pedestrian entry"
+          ]
+        }
+      ]
+    }
+  ],
+  "alerts": [
+    {
+      "commuter": "Rider A — Maninagar night-shift nurse on a scooter (sample)",
+      "matched_places": [
+        "Ghodasar",
+        "Maninagar"
+      ],
+      "matched_types": [
+        "road"
+      ],
+      "notice_title": "Ahmedabad Traffic Diversions for Two Months Due to Bullet Train Project Work",
+      "confidence": "high",
+      "hazards": [
+        {
+          "sub_type": "road",
+          "places": [
+            "Jashodanagar",
+            "Ghodasar",
+            "BRTS corridor (Jashodanagar-Ghodasar)",
+            "Maninagar",
+            "Dakshini",
+            "Nathalal Zagda Bridge"
+          ],
+          "hazard_types": [
+            "night_work_zone",
+            "diversion"
+          ],
+          "severity": "high",
+          "road_users": [
+            "two_wheeler",
+            "pedestrian"
+          ],
+          "guidance": {
+            "night_work_zone": {
+              "two_wheeler": {
+                "en": "Two-wheelers: slow down, keep headlights on dip, use the stated alternative after dark.",
+                "gu": "ટુ-વ્હીલર: ધીમે ચલાવો, હેડલાઇટ ચાલુ રાખો, અંધારામાં વૈકલ્પિક રૂટ વાપરો.",
+                "hi": "दोपहिया: धीमे चलें, हेडलाइट जलाए रखें, अंधेरे में वैकल्पिक रूट लें।"
+              },
+              "pedestrian": {
+                "en": "Do not walk through the work zone after dark; use the lit alternative route.",
+                "gu": "અંધારામાં જ્યાં કામ ચાલે છે ત્યાં ચાલીને ન જાઓ; પ્રકાશવાળો વૈકલ્પિક રૂટ વાપરો.",
+                "hi": "अंधेरे में कार्य क्षेत्र से पैदल न जाएं; रोशनी वाला वैकल्पिक रूट लें।"
+              }
+            },
+            "diversion": {
+              "two_wheeler": {
+                "en": "Follow the signed diversion and allow extra time.",
+                "gu": "સાઇનવાળા ડાયવર્ઝનને અનુસરો અને વધારાનો સમય રાખો.",
+                "hi": "बोर्ड वाले डायवर्ज़न का पालन करें और अतिरिक्त समय रखें।"
+              },
+              "pedestrian": {
+                "en": "Follow the signed diversion and allow extra time.",
+                "gu": "સાઇનવાળા ડાયવર્ઝનને અનુસરો અને વધારાનો સમય રાખો.",
+                "hi": "बोर्ड वाले डायवर्ज़न का पालन करें और अतिरिक्त समय रखें।"
+              }
+            }
+          },
+          "reasons": [
+            "night daily hours 00:00-05:00 + work cue",
+            "stated alternative route"
+          ]
+        }
+      ],
+      "rendered": {
+        "whatsapp": "*તમારો રૂટ અસરગ્રસ્ત છે: ઘોડાસર, મણિનગર*\n1 ડિસેમ્બર 2026 થી 31 જાન્યુઆરી 2027 સુધી\nદરરોજ 00:00-05:00\nવૈકલ્પિક રૂટ: બીઆરટીએસ કોરિડોર (મણિનગર); ખોખરા via એલ.જી. કોર્નર → સિદ્ધિવિનાયક સર્કલ → હેડકી ગાર્ડન → અનુપમ બ્રિજ\nમુસાફરી પહેલા ચકાસો.\nસ્ત્રોત: https://theliveahmedabad.com/2026/12/02/ahmedabad-traffic-diversions-for-two-months-due-to-bullet-train-project-work/\nજોખમ: રાત્રે કામગીરી ઝોન, ડાયવર્ઝન — ટુ-વ્હીલર માટે ઉચ્ચ તીવ્રતા.\nટુ-વ્હીલર: ધીમે ચલાવો, હેડલાઇટ ચાલુ રાખો, અંધારામાં વૈકલ્પિક રૂટ વાપરો.\nસાઇનવાળા ડાયવર્ઝનને અનુસરો અને વધારાનો સમય રાખો.",
+        "sms": "તમારો રૂટ અસરગ્રસ્ત છે: ઘોડાસર, મણિનગર 1 ડિસેમ્બર 2026 થી 31 જાન્યુઆરી 2027 સુધી દરરોજ 00:00-05:00 વૈકલ્પિક રૂટ: બીઆરટીએસ કોરિડોર (મણિનગર); ખોખરા via એલ.જી. કોર્નર → સિદ્ધિવિનાયક સર્કલ → હેડકી ગાર્ડન → અનુપમ બ્રિજ મુસાફરી પહેલા ચકાસો. Src: The Live Ahmedabad 2Dec જોખમ: રાત્રે કામગીરી ઝોન ઉચ્ચ.",
+        "sms_chars": 294,
+        "sms_encoding": "UCS-2",
+        "sms_segments": 5
+      }
+    },
+    {
+      "commuter": "Rider B — Sarkhej to SG Highway office rider (sample)",
+      "matched_places": [
+        "Makarba",
+        "Sarkhej",
+        "SG Highway"
+      ],
+      "matched_types": [
+        "road"
+      ],
+      "notice_title": "Makarba underpass closure notice (Gujarati original, GSTV)",
+      "confidence": "high",
+      "hazards": [
+        {
+          "sub_type": "road",
+          "places": [
+            "Makarba",
+            "Makarba underpass",
+            "Batak Circle",
+            "Sarkhej",
+            "SG Highway"
+          ],
+          "hazard_types": [
+            "underpass_closure",
+            "diversion"
+          ],
+          "severity": "medium",
+          "road_users": [
+            "two_wheeler",
+            "pedestrian"
+          ],
+          "guidance": {
+            "underpass_closure": {
+              "two_wheeler": {
+                "en": "Use the stated alternative route; do not enter the closed underpass.",
+                "gu": "આપેલો વૈકલ્પિક રૂટ વાપરો; બંધ અંડરપાસમાં ન જાઓ.",
+                "hi": "बताया गया वैकल्पिक रूट लें; बंद अंडरपास में न जाएं।"
+              },
+              "pedestrian": {
+                "en": "Do not walk through the closed underpass; cross at the marked crossing on the alternative route.",
+                "gu": "બંધ અંડરપાસમાંથી ચાલીને ન જાઓ; વૈકલ્પિક રૂટ પરના ચિહ્નિત ક્રોસિંગથી પસાર થાઓ.",
+                "hi": "बंद अंडरपास से पैदल न जाएं; वैकल्पिक रूट पर निर्धारित क्रॉसिंग से पार करें।"
+              }
+            },
+            "diversion": {
+              "two_wheeler": {
+                "en": "Follow the signed diversion and allow extra time.",
+                "gu": "સાઇનવાળા ડાયવર્ઝનને અનુસરો અને વધારાનો સમય રાખો.",
+                "hi": "बोर्ड वाले डायवर्ज़न का पालन करें और अतिरिक्त समय रखें।"
+              },
+              "pedestrian": {
+                "en": "Follow the signed diversion and allow extra time.",
+                "gu": "સાઇનવાળા ડાયવર્ઝનને અનુસરો અને વધારાનો સમય રાખો.",
+                "hi": "बोर्ड वाले डायवर्ज़न का पालन करें और अतिरिक्त समय रखें।"
+              }
+            }
+          },
+          "reasons": [
+            "underpass among affected places",
+            "stated alternative route"
+          ]
+        }
+      ],
+      "rendered": {
+        "whatsapp": "*Your route is affected: Makarba, Sarkhej, SG Highway*\nFrom 05 Dec 2026 to 03 Feb 2027\nAlternative: Makarba overbridge; LC-24; LC-26 (Katariya underpass)\nVerify before travel.\nSource: https://www.gstv.in/news/gujarat/ahmedabad/the-makarba-underpass-in-ahmedabad-will-be-closed-for-2-months-an-alternative-route-for-motorists-will-be-announced-from-december-5\nHazard: underpass closure, diversion — MEDIUM severity for two wheeler.\nUse the stated alternative route; do not enter the closed underpass.\nFollow the signed diversion and allow extra time.",
+        "sms": "Your route is affected: Makarba, Sarkhej, SG Highway From 05 Dec 2026 to 03 Feb 2027 Alternative: Makarba overbridge; LC-24; LC-26 (Katariya underpass) Verify before travel. Src: GSTV 4Dec Hazard: underpass closure MEDIUM.",
+        "sms_chars": 222,
+        "sms_encoding": "GSM-7",
+        "sms_segments": 2
+      }
+    },
+    {
+      "commuter": "Pedestrian C — Makarba school-run parent on foot (sample)",
+      "matched_places": [
+        "Makarba",
+        "Sarkhej"
+      ],
+      "matched_types": [
+        "road"
+      ],
+      "notice_title": "Makarba underpass closure notice (Gujarati original, GSTV)",
+      "confidence": "high",
+      "hazards": [
+        {
+          "sub_type": "road",
+          "places": [
+            "Makarba",
+            "Makarba underpass",
+            "Batak Circle",
+            "Sarkhej",
+            "SG Highway"
+          ],
+          "hazard_types": [
+            "underpass_closure",
+            "diversion"
+          ],
+          "severity": "medium",
+          "road_users": [
+            "two_wheeler",
+            "pedestrian"
+          ],
+          "guidance": {
+            "underpass_closure": {
+              "two_wheeler": {
+                "en": "Use the stated alternative route; do not enter the closed underpass.",
+                "gu": "આપેલો વૈકલ્પિક રૂટ વાપરો; બંધ અંડરપાસમાં ન જાઓ.",
+                "hi": "बताया गया वैकल्पिक रूट लें; बंद अंडरपास में न जाएं।"
+              },
+              "pedestrian": {
+                "en": "Do not walk through the closed underpass; cross at the marked crossing on the alternative route.",
+                "gu": "બંધ અંડરપાસમાંથી ચાલીને ન જાઓ; વૈકલ્પિક રૂટ પરના ચિહ્નિત ક્રોસિંગથી પસાર થાઓ.",
+                "hi": "बंद अंडरपास से पैदल न जाएं; वैकल्पिक रूट पर निर्धारित क्रॉसिंग से पार करें।"
+              }
+            },
+            "diversion": {
+              "two_wheeler": {
+                "en": "Follow the signed diversion and allow extra time.",
+                "gu": "સાઇનવાળા ડાયવર્ઝનને અનુસરો અને વધારાનો સમય રાખો.",
+                "hi": "बोर्ड वाले डायवर्ज़न का पालन करें और अतिरिक्त समय रखें।"
+              },
+              "pedestrian": {
+                "en": "Follow the signed diversion and allow extra time.",
+                "gu": "સાઇનવાળા ડાયવર્ઝનને અનુસરો અને વધારાનો સમય રાખો.",
+                "hi": "बोर्ड वाले डायवर्ज़न का पालन करें और अतिरिक्त समय रखें।"
+              }
+            }
+          },
+          "reasons": [
+            "underpass among affected places",
+            "stated alternative route"
+          ]
+        }
+      ],
+      "rendered": {
+        "whatsapp": "*आपका रूट प्रभावित है: मकरबा, सरखेज*\n5 दिसंबर 2026 से 3 फरवरी 2027 तक\nवैकल्पिक रूट: Makarba overbridge; LC-24; LC-26 (Katariya underpass)\nयात्रा से पहले जांचें।\nस्रोत: https://www.gstv.in/news/gujarat/ahmedabad/the-makarba-underpass-in-ahmedabad-will-be-closed-for-2-months-an-alternative-route-for-motorists-will-be-announced-from-december-5\nखतरा: अंडरपास बंद, डायवर्ज़न — पैदल यात्री के लिए मध्यम गंभीरता।\nबंद अंडरपास से पैदल न जाएं; वैकल्पिक रूट पर निर्धारित क्रॉसिंग से पार करें।\nबोर्ड वाले डायवर्ज़न का पालन करें और अतिरिक्त समय रखें।",
+        "sms": "आपका रूट प्रभावित है: मकरबा, सरखेज 5 दिसंबर 2026 से 3 फरवरी 2027 तक वैकल्पिक रूट: Makarba overbridge; LC-24; LC-26 (Katariya underpass) यात्रा से पहले जांचें। Src: GSTV 4Dec खतरा: अंडरपास बंद मध्यम.",
+        "sms_chars": 198,
+        "sms_encoding": "UCS-2",
+        "sms_segments": 3
+      }
+    },
+    {
+      "commuter": "Rider D — Gandhinagar crossing two-wheeler (sample)",
+      "matched_places": [
+        "Gandhinagar"
+      ],
+      "matched_types": [
+        "road"
+      ],
+      "notice_title": "Ahmedabad Train Diversions Announced for Railway Works",
+      "confidence": "medium",
+      "hazards": [
+        {
+          "sub_type": "road",
+          "places": [
+            "Adaraj Moti",
+            "Gandhinagar"
+          ],
+          "hazard_types": [
+            "level_crossing_closure"
+          ],
+          "severity": "high",
+          "road_users": [
+            "two_wheeler",
+            "pedestrian"
+          ],
+          "guidance": {
+            "level_crossing_closure": {
+              "two_wheeler": {
+                "en": "Do not cross closed gates; use the stated alternative crossing.",
+                "gu": "બંધ ફાટક ઓળંગશો નહીં; આપેલો વૈકલ્પિક ક્રોસિંગ વાપરો.",
+                "hi": "बंद फाटक पार न करें; बताया गया वैकल्पिक क्रॉसिंग लें।"
+              },
+              "pedestrian": {
+                "en": "Do not cross closed gates on foot; use the stated alternative crossing.",
+                "gu": "બંધ ફાટક પગપાળા ઓળંગશો નહીં; આપેલો વૈકલ્પિક ક્રોસિંગ વાપરો.",
+                "hi": "बंद फाटक पैदल पार न करें; बताया गया वैकल्पिक क्रॉसिंग लें।"
+              }
+            }
+          },
+          "reasons": [
+            "railway-crossing closure cue in the same sentence",
+            "no alternative route stated for the road hazard"
+          ]
+        },
+        {
+          "sub_type": "rail",
+          "places": [
+            "Satlana",
+            "Dudia",
+            "Dundada",
+            "Luni",
+            "Samdari",
+            "Bhildi",
+            "Ahmedabad",
+            "Mehsana",
+            "Palanpur",
+            "Abu Road",
+            "Phalna",
+            "Marwar",
+            "Pali Marwar"
+          ],
+          "hazard_types": [
+            "rail_diversion"
+          ],
+          "severity": "medium",
+          "road_users": [
+            "rail passenger"
+          ],
+          "guidance": {},
+          "reasons": [
+            "rail diversion: affects rail passengers, out of scope for this Theme-2 rider/pedestrian entry"
+          ]
+        }
+      ],
+      "rendered": {
+        "whatsapp": "*Your route is affected: Gandhinagar*\nFrom 05 Dec 2026 to 07 Dec 2026\nNo alternative route is stated in the notice — check the official source before travelling.\nSource: https://urbanacres.in/ahmedabad-train-diversions-a-uae1ed4ccd554beed3/\nHazard: level crossing closure — HIGH severity for two wheeler.\nDo not cross closed gates. Wait for the official update before travelling.",
+        "sms": "Your route is affected: Gandhinagar From 05 Dec 2026 to 07 Dec 2026 No alternative route is stated in the notice — check the official source before travelling. Src: Urban Acres 3Dec Hazard: level crossing closure HIGH.",
+        "sms_chars": 218,
+        "sms_encoding": "UCS-2",
+        "sms_segments": 4
+      }
+    }
+  ],
+  "operator_review": []
+}
